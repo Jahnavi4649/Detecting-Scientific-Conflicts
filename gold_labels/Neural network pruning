@@ -1,0 +1,21 @@
+{
+"pair_id": "Medoji-pair2",
+"domain": "computer science",
+"paper_a": {
+"title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+"authors": "Jonathan Frankle and Michael Carbin",
+"year": 2019,
+"doi_or_url": "..."
+},
+"paper_b": {
+"title": "Rethinking The Value Of Network Pruning",
+"authors": "Zhuang Liu, Mingjie Sun, Tinghui Zhou, Gao Huang, Trevor Darrell",
+"year": 2019,
+"doi_or_url": "..."
+},
+"conflicting_claim": "Method X improves accuracy on benchmark Y",
+"conflict_type": "replication_failure",
+"evidence_a": "Section 5, Table 2: ...",
+"evidence_b": "Section 4: ...",
+"explanation": "Paper B finds no improvement with stronger baselines."
+}
