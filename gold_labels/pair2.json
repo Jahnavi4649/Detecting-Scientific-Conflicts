@@ -1,0 +1,21 @@
+{
+"pair_id": "pair2",
+"domain": "deep learning",
+"paper_a": {
+"title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+"authors": "Jonathan Frankle and Michael Carbin",
+"year": 2019,
+"doi_or_url": "https://arxiv.org/abs/1803.03635"
+},
+"paper_b": {
+"title": "Rethinking The Value Of Network Pruning",
+"authors": "Zhuang Liu, Mingjie Sun, Tinghui Zhou, Gao Huang, Trevor Darrell",
+"year": 2019,
+"doi_or_url": "https://openreview.net/forum?id=rJlnB3C5Ym"
+},
+"conflicting_claim": "An unstructured pruned subnetwork achieves higher test accuracy when trained from its original initial weights than when the same subnetwork is trained from freshly randomized weights.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Figures 3 and 4, random reinitialization experiment: Frankle and Carbin kept the same pruned LeNet structure and compared reusing its original initial weights with drawing fresh random weights. Reusing the original initialization helped the pruned network train effectively on MNIST.",
+  "evidence_b": "Appendix A, Figure 7 and Table 8: In the CIFAR-10 experiments with unstructured pruning, Liu et al. found that the original initialization improved test accuracy at a starting learning rate of 0.01. At 0.1, it offered no consistent advantage over fresh random initialization.",
+  "explanation": "Both papers compare reusing the original starting weights with randomly reinitializing the same pruned subnetwork. Frankle and Carbin found a benefit from the original initialization in their experiments. Liu et al. showed that this benefit depended on the starting learning rate in their CIFAR-10 experiments, so the advantage did not hold across all the training settings they tested."
+}
