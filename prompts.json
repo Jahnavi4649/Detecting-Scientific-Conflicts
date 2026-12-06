@@ -1,1 +1,16 @@
-
+{
+  "strategies": {
+    "direct": "Identify the main scientific disagreement between Paper A and Paper B.",
+    "evidence_first": "Compare what each paper found and the conditions under which it found it. Check whether differences in methods, data, or scope explain the different findings. Use that comparison to identify and classify the main disagreement."
+  },
+  "instructions": "Use only the supplied excerpts. Return one JSON object with exactly three fields: conflicting_claim, conflict_type, and explanation. Choose one conflict_type from: {categories}. Explain the disagreement in 2 to 4 sentences.",
+  "categories": [
+    "contradictory_results",
+    "methodological_disagreement",
+    "replication_failure",
+    "definition_scope_mismatch",
+    "effect_size_disagreement",
+    "outdated_information"
+  ],
+  "template": "{strategy}\n\n{instructions}\n\nPaper A:\n{paper_a}\n\nPaper B:\n{paper_b}"
+}
