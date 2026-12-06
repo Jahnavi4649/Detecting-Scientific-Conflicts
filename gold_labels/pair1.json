@@ -1,0 +1,21 @@
+{
+"pair_id": "pair1",
+"domain": "labor economics",
+"paper_a": {
+"title": "Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania",
+"authors": "David Card and Alan B. Krueger",
+"year": 1994,
+"doi_or_url": "https://doi.org/10.2307/2118030"
+},
+"paper_b": {
+"title": "The Effect of New Jersey's Minimum Wage Increase on Fast-Food Employment: A Re-evaluation using Payroll Records",
+"authors": "David Neumark and William Wascher",
+"year": 1995,
+"doi_or_url": "https://doi.org/10.3386/w5224"
+},
+"conflicting_claim": "New Jersey's 1992 minimum-wage increase did not reduce fast-food employment in New Jersey relative to Pennsylvania.",
+"conflict_type": "replication_failure",
+"evidence_a": "Abstract: Based on surveys of 410 fast-food restaurants in New Jersey and eastern Pennsylvania before and after the increase, Card and Krueger found no indication that the higher minimum wage reduced employment.",
+  "evidence_b": "Abstract, second finding: Using payroll records from 230 fast-food restaurants, Neumark and Wascher estimated that New Jersey employment fell by 4.6% relative to Pennsylvania. The estimate was statistically significant at the 5% level.",
+  "explanation": "Both papers examine the same minimum-wage increase and use Pennsylvania as a comparison group. Card and Krueger's survey-based analysis found no evidence of an employment decline, while Neumark and Wascher's payroll-based analysis estimated a relative decline. The studies use different data sources and restaurant samples, which may help explain why their estimates differ."
+}
