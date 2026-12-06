@@ -1,0 +1,21 @@
+{
+"pair_id": "pair3",
+"domain": "natural language processing",
+"paper_a": {
+"title": "Achieving Human Parity on Automatic Chinese to English News Translation",
+"authors": "Hany Hassan et al.",
+"year": 2018,
+"doi_or_url": "https://arxiv.org/abs/1803.05567"
+},
+"paper_b": {
+"title": "Has Machine Translation Achieved Human Parity? A Case for Document-level Evaluation",
+"authors": "Samuel Läubli, Rico Sennrich, Martin Volk",
+"year": 2018,
+"doi_or_url": "https://aclanthology.org/D18-1512/"
+},
+"conflicting_claim": "The evaluated neural machine translation system matches professional human translation in quality on the WMT 2017 Chinese-to-English news translation task.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Table 5(g): In the combined sentence-level evaluation, the Combo-6 machine translation system and the professional human reference (Reference-HT) were in the same statistical ranking group.",
+  "evidence_b": "Section 3, Figure 1(a): In the adequacy evaluation, raters showed no statistically significant preference between human and machine translations when judging isolated sentences. When judging whole documents, they significantly preferred human translations.",
+  "explanation": "Hassan et al. reported human parity based on sentence-level evaluation. Läubli et al. found that professional human translations were preferred for adequacy when raters could see the full document. The follow-up therefore limits the scope of the parity claim: a tie on isolated sentences does not establish a tie on whole documents."
+}
