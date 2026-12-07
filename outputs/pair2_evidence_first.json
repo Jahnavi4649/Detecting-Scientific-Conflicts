@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Winning ticket initializations from the original network are necessary for sparse pruned subnetworks to achieve optimal test accuracy when trained from scratch.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A asserts that sparse subnetworks train effectively and reach high accuracy specifically because their initial weights won an initialization lottery. Paper B finds that training pruned architectures with fresh random initializations performs just as well as using the winning ticket initializations. As demonstrated in Appendix A, this discrepancy is driven by hyperparameter choices: the advantage of original initial weights observed under a lower learning rate disappears when using an optimal, higher learning rate."
+}

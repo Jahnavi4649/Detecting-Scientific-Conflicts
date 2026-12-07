@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether the 1992 New Jersey minimum wage increase reduced fast-food restaurant employment relative to Pennsylvania.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A evaluated telephone survey data from fast-food restaurants and found no evidence that the minimum wage increase reduced employment. In contrast, Paper B re-evaluated the policy change using administrative payroll records and found a statistically significant 4.6 percent decrease in employment. The disagreement stems from differences in data collection methods, as Paper B demonstrates that survey data exhibited far higher variation than actual payroll records."
+}

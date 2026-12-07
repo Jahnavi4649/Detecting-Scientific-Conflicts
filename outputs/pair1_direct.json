@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Whether the New Jersey minimum wage increase reduced fast-food restaurant employment relative to Pennsylvania.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A finds no evidence that raising the minimum wage reduced employment, reporting data that implies an employment increase in New Jersey relative to the Pennsylvania control group. Conversely, Paper B uses actual payroll records to evaluate the same event and finds that the minimum wage increase led to a statistically significant 4.6 percent decrease in relative employment. As a result, the two studies arrive at opposite conclusions regarding the impact of the policy on employment."
+}

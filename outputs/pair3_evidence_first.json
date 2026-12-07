@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Neural machine translation achieves quality parity with professional human translation on Chinese\u2013English news translation tasks.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A concludes that its neural machine translation system reaches human parity with professional human translators on the WMT Chinese\u2013English news task. Paper B challenges this finding by applying an alternative evaluation protocol that assesses entire documents rather than isolated sentences. Under document-level evaluation, human raters show a stronger preference for human translation, as context reveals errors that are difficult or impossible to detect when evaluating single sentences."
+}
